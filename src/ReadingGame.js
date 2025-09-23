@@ -10,7 +10,7 @@ export default function ReadingGame({ userId }) {
   const [message, setMessage] = useState('');
 
   async function saveResult(result, notes) {
-    await fetch(`http://localhost:5000/api/test/${userId}`, {
+    await fetch(`http://localhost:5001/api/test/${userId}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ testType: "Reading", result, notes })
